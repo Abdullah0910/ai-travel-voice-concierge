@@ -2,8 +2,10 @@
 <img width="848" height="464" alt="Screenshot 2026-08-11 052209" src="https://github.com/user-attachments/assets/241f3bda-dd49-4ae0-88d9-a66e8db1a00a" />
 <img width="680" height="464" alt="Screenshot 2026-08-11 052219" src="https://github.com/user-attachments/assets/ac3cdec8-306f-4573-8ad2-615ba99fcab7" />
 <img width="530" height="446" alt="Screenshot 2026-08-11 052224" src="https://github.com/user-attachments/assets/cf7ff51c-9c5d-471f-97ea-2915298191dc" />
+
 ## Logs
 <img width="932" height="511" alt="Screenshot 2026-08-11 025212" src="https://github.com/user-attachments/assets/22df3886-b01d-4130-a516-8c52540f1ee4" />
+
 ## Backend API
 <img width="960" height="600" alt="Screenshot 2026-08-11 052243" src="https://github.com/user-attachments/assets/9c2e539e-d582-46b9-adbb-66385ccefde9" />
 <img width="884" height="464" alt="Screenshot 2026-08-11 052307" src="https://github.com/user-attachments/assets/163257fc-9173-47ac-a679-dbbacc574dbc" />
